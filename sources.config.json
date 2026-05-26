@@ -1,0 +1,33 @@
+{
+  "$schema": "./src/config/sources.schema.json",
+  "sources": [
+    {
+      "id": "buildspace",
+      "name": "Buildspace",
+      "allowed_origins": [
+        "https://buildspace.so",
+        "https://www.buildspace.so",
+        "http://localhost:3000"
+      ],
+      "default_currency": "INR",
+      "webhook_secret_env": "BUILDSPACE_WEBHOOK_SECRET",
+      "metadata": {
+        "owner": "buildspace"
+      }
+    },
+    {
+      "id": "dimssu",
+      "name": "Dimssu",
+      "allowed_origins": [
+        "https://dimssu.com",
+        "https://www.dimssu.com",
+        "http://localhost:3000"
+      ],
+      "default_currency": "INR",
+      "webhook_secret_env": "DIMSSU_WEBHOOK_SECRET",
+      "metadata": {
+        "owner": "dimssu"
+      }
+    }
+  ]
+}
