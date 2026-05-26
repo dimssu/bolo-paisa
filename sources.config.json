@@ -7,7 +7,9 @@
       "allowed_origins": [
         "https://buildspace.so",
         "https://www.buildspace.so",
-        "http://localhost:3000"
+        "https://buildspace.dimssu.com",
+        "http://localhost:3000",
+        "http://localhost:4321"
       ],
       "default_currency": "INR",
       "webhook_secret_env": "BUILDSPACE_WEBHOOK_SECRET",
